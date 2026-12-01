@@ -3,7 +3,8 @@ strictDepBuilds: true
 allowBuilds:
   esbuild: true
 
-minimumReleaseAge: 4320
+# Explicit zero disables pnpm's default waiting period for new releases.
+minimumReleaseAge: 0
 
 updateConfig:
   # Update this manually when .nvmrc moves to the next Node LTS line.
