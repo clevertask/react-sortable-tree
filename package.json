@@ -44,25 +44,25 @@
     "validate:deps": "pnpm run fmt:check && pnpm run lint && pnpm run e2e:install && pnpm run e2e"
   },
   "dependencies": {
-    "@dnd-kit/abstract": "0.5.3",
-    "@dnd-kit/dom": "0.5.3",
-    "@dnd-kit/helpers": "0.5.3",
-    "@dnd-kit/react": "0.5.3",
+    "@dnd-kit/abstract": "0.5.4",
+    "@dnd-kit/dom": "0.5.4",
+    "@dnd-kit/helpers": "0.5.4",
+    "@dnd-kit/react": "0.5.4",
     "@griffel/react": "^1.7.8",
     "classnames": "^2.5.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "typescript": "~7.0.2",
-    "vite": "^8.4.2"
+    "lint-staged": "^17.7.1",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
   },
   "peerDependencies": {
     "react": ">=18.3.1 <20.0.0",
