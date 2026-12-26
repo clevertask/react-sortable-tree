@@ -13,6 +13,7 @@ import { isKeyboardEvent } from '@dnd-kit/dom/utilities';
 import { arrayMove } from '@dnd-kit/helpers';
 import type { ActivationConstraints, Sensors, UniqueIdentifier } from '@dnd-kit/abstract';
 
+import { batchDragAccessibility } from '../dragAccessibility';
 import {
   buildFlattenedItems,
   getTreeItemMoveResult,
@@ -754,6 +755,7 @@ function PrivateSortableTree<T extends TreeItem = TreeItem>({
   return (
     <div ref={treeRef} role="tree">
       <DragDropProvider
+        plugins={batchDragAccessibility}
         sensors={pointerSensors}
         onDragStart={handleDragStart}
         onDragMove={handleDragMove}

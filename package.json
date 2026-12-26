@@ -48,6 +48,7 @@
     "@dnd-kit/dom": "0.5.4",
     "@dnd-kit/helpers": "0.5.4",
     "@dnd-kit/react": "0.5.4",
+    "@dnd-kit/state": "0.5.4",
     "@griffel/react": "^1.7.8",
     "classnames": "^2.5.1"
   },
